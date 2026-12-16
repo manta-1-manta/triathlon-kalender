@@ -4,33 +4,34 @@ UIDs sind stabil (Woche + Einheit), damit Kalender-Updates Einträge ersetzen st
 import datetime as dt, sys
 
 START = dt.date(2026, 12, 14)  # Montag Woche 1
-# Woche: (Fokus, L1 km, L2 Hauptteil, R2 Hauptteil)
+# Woche: (Fokus, L1, L2 Hauptteil, R2 Hauptteil, R1 Dauer/Inhalt)  -- ab W2 leistungsorientiert (16.12.)
 WEEKS = {
- 1: ("Tests", "14 km", None, None),
- 2: ("Feiertage, flexibel", "15 km", "8×20 s Steigerungen", "3×8 min Sweet Spot"),
- 3: ("Aufbau", "16 km", "3×8 min Schwelle", "3×10 min Sweet Spot"),
- 4: ("Aufbau", "17 km", "3×10 min Schwelle", "3×12 min Sweet Spot"),
- 5: ("Entlastung", "13 km", "8×20 s Steigerungen", "locker, Trittfrequenz"),
- 6: ("Aufbau", "17 km", "2×12 min Schwelle", "2×15 min Sweet Spot"),
- 7: ("Aufbau, FTP-Retest", "18 km", "2×15 min Schwelle", None),
+ 1: ("Tests", "14 km", None, None, "75–90 min"),
+ 2: ("Feiertage, flexibel", "16 km Z2", "4×6 min Z4 (4:30–4:35)", "3×10 min Sweet Spot 176–186 W", "2:00 h Z2"),
+ 3: ("Aufbau", "17 km, letzte 3 km Z3", "3×10 min Z4 (4:25–4:41)", "2×15 min Sweet Spot 176–186 W", "2:15 h Z2"),
+ 4: ("Aufbau", "18 km, letzte 4 km Z3", "2×15 min Z4 (4:25–4:41)", "4×8 min Schwelle 195–205 W", "2:30 h Z2"),
+ 5: ("Entlastung", "14 km Z2", "6×1 min Z5, 2 min locker", "60 min locker, 6×30 s hohe Trittfrequenz", "1:30 h Z2"),
+ 6: ("Aufbau", "19 km, letzte 5 km Z3", "3×12 min Z4 (4:25–4:41)", "5×4 min VO2max 220–235 W, 3 min locker", "2:30 h mit 3×15 min Z3 (155–175 W)"),
+ 7: ("Aufbau, FTP-Retest", "20 km, letzte 5 km Z3", "6×1 km in 4:20, 90 s Trab", None, "2:30 h Z2"),
 }
-L1_TXT = "Durchgehend locker, flach bis wellig. Ab Woche 4 die letzten 2 km etwas zügiger, nicht hart. Intensität: Z2, Puls ≤ 150 bis zum Test."
-L2_TXT = "15 min einlaufen, Hauptteil: {x}, Pause 2–3 min traben, 10 min auslaufen. Schwelle = Pace aus dem 30-min-Test, Steigerungen bis ca. 90 %."
-L3_TXT = "40–55 min ruhig, optional 4×20 s Steigerungen am Ende. Z1–Z2."
-R1_TXT = "MyWhoosh 75–120 min, bei gutem Wetter draußen (Karoo) bis 150 min. Trittfrequenz 85–95. Z2: 112–150 W (56–75 % von FTP 200 W). Outdoor ohne Powermeter: Puls ca. 135–150."
-R2_TXT = "15 min einfahren, Hauptteil: {x}, Pause 3–5 min locker, 10 min ausfahren. Sweet Spot 176–186 W (88–93 % von FTP 200 W)."
-R3_TXT = "60 min locker auf MyWhoosh (110–140 W), direkt danach 15 min locker laufen."
+L1_TXT = "Flach bis wellig. Z2 = Puls 164–172 (ca. 5:10–5:45/km). Z3-Ende = 4:44–5:03/km, Puls 173–182."
+L2_TXT = "15 min einlaufen, Hauptteil: {x}, Pause 2 min traben, 10 min auslaufen. Z4 = 4:25–4:41/km, Puls 183–192 (LTHR 193)."
+L3_TXT = "45–60 min ruhig, Puls bis 165, am Ende 4×20 s Steigerungen."
+R1_TXT = "{x}. MyWhoosh oder bei gutem Wetter draußen (Karoo). Trittfrequenz 85–95. Z2: 112–150 W (FTP 200 W). Outdoor ohne Powermeter: Puls ca. 135–150."
+R2_TXT = "15 min einfahren, Hauptteil: {x}, Pause 3–5 min locker, 10 min ausfahren. FTP 200 W."
+R3_TXT = "75 min Z2 auf MyWhoosh (120–145 W), direkt danach 15 min laufen (ca. 5:15/km)."
 K_TXT = "Hip Mobility plus Rumpf: Kniebeugen, Ausfallschritte, Wadenheben, Planks, Glute Bridges, je 3 Sätze. Kein Muskelkater vor L1."
 FTP_TXT = ("FTP-Test MyWhoosh, ca. 60 min. 1) 20 min einfahren mit 3×1 min zügig. 2) 5 min sehr hart, 10 min locker. "
            "3) 20 min so gleichmäßig hart wie möglich. 4) 10 min ausfahren. FTP = 95 % der 20-min-Leistung. Diesmal gleichmäßig ab ca. 205 W starten, nicht negativ pacen.")
 FTP_DONE = ("FTP-Test erledigt (13.12., MyWhoosh): 20 min Ø 211 W, Puls Ø 193, max. 207. "
             "FTP für die Planung: 200 W (ca. 3,1 W/kg). Retest Ende Jänner.")
+RUN_DONE = ("Lauftest erledigt (16.12.): 6,7 km in 30 min, Ø 4:28/km, LTHR 193 (Ø Puls letzte 20 min). Zonen im Plan-Doc, Tab Zonen.")
 RUN_TXT = ("Lauftest 30 min, ca. 55 min. 15 min einlaufen mit 3 Steigerungen, 30 min allein flach so schnell wie gleichmäßig möglich "
            "(Runde bei Minute 10), 10 min auslaufen. Erste 5 min bewusst kontrolliert. Ich lese LTHR und Schwellenpace aus Strava.")
 PRIO = "Prio {p} von 7. Bei 3 Einheiten: Prio 1–3, bei 5: Prio 1–5, bei 7: alle. Tag frei verschiebbar; harte Einheiten nie an zwei Tagen hintereinander."
 
 def events():
-    for w, (fokus, l1, l2, r2) in WEEKS.items():
+    for w, (fokus, l1, l2, r2, r1) in WEEKS.items():
         mon = START + dt.timedelta(weeks=w - 1)
         d = lambda i: mon + dt.timedelta(days=i)
         if w == 1:
@@ -38,8 +39,8 @@ def events():
             yield w, "R2", mon - dt.timedelta(days=1), "✓ FTP-Test erledigt: 211 W → FTP 200 W", FTP_DONE, 4
             yield w, "L3", d(1), "L3 Lockerer Lauf (40–50 min)", L3_TXT, 5
             yield w, "K", d(1), "K Kraft und Mobility (25–35 min)", K_TXT, 6
-            yield w, "L2", d(2), "Lauftest 30 min (55 min gesamt)", RUN_TXT, 3
-            yield w, "R1", d(3), "R1 Rad Ausdauer 112–150 W (75–120 min)", R1_TXT, 2
+            yield w, "L2", d(2), "✓ Lauftest erledigt: 4:28/km, LTHR 193", RUN_DONE, 3
+            yield w, "R1", d(3), "R1 Rad locker 115–135 W (75–90 min)", R1_TXT.format(x="75–90 min, nach dem Lauftest am unteren Ende (115–135 W)"), 2
             yield w, "R3", d(4), "R3 Rad locker + Koppellauf (60+15 min)", R3_TXT, 7
             yield w, "L1", d(6), f"L1 Langer Lauf {l1}", L1_TXT, 1
         else:
@@ -48,10 +49,10 @@ def events():
                 yield w, "R2", d(1), "FTP-Retest MyWhoosh (60 min)", FTP_TXT, 4
             else:
                 yield w, "R2", d(1), f"R2 Rad Qualität: {r2}", R2_TXT.format(x=r2), 4
-            yield w, "L3", d(2), "L3 Lockerer Lauf (40–55 min)", L3_TXT, 5
+            yield w, "L3", d(2), "L3 Lockerer Lauf (45–60 min)", L3_TXT, 5
             yield w, "L2", d(3), f"L2 Lauf: {l2}", L2_TXT.format(x=l2), 3
-            yield w, "R3", d(4), "R3 Rad locker + Koppellauf (60+15 min)", R3_TXT, 7
-            yield w, "R1", d(5), "R1 Rad Ausdauer 112–150 W (75–150 min)", R1_TXT, 2
+            yield w, "R3", d(4), "R3 Rad Z2 + Koppellauf (75+15 min)", R3_TXT, 7
+            yield w, "R1", d(5), f"R1 Rad lang: {r1}", R1_TXT.format(x=r1), 2
             yield w, "L1", d(6), f"L1 Langer Lauf {l1}", L1_TXT, 1
 
 def esc(s):
