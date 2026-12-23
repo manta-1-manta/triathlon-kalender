@@ -14,9 +14,9 @@ WEEKS = {
  6: ("Aufbau", "19 km, letzte 5 km Z3", "3×12 min Z4 (4:25–4:41)", "5×4 min VO2max 220–235 W, 3 min locker", "2:30 h mit 3×15 min Z3 (155–175 W)"),
  7: ("Aufbau, FTP-Retest", "20 km, letzte 5 km Z3", "6×1 km in 4:20, 90 s Trab", None, "2:30 h Z2"),
 }
-L1_TXT = "Flach bis wellig. Z2 = Puls 164–172 (ca. 5:10–5:45/km). Z3-Ende = 4:44–5:03/km, Puls 173–182."
+L1_TXT = "Flach bis wellig. Locker = Puls 140–155, bergauf bis 160 (Sprechtest). Z3-Ende = 4:44–5:03/km, Puls 173–182."
 L2_TXT = "15 min einlaufen, Hauptteil: {x}, Pause 2 min traben, 10 min auslaufen. Z4 = 4:25–4:41/km, Puls 183–192 (LTHR 193)."
-L3_TXT = "45–60 min ruhig, Puls bis 165, am Ende 4×20 s Steigerungen."
+L3_TXT = "45–60 min ruhig, Puls 140–155, am Ende 4×20 s Steigerungen nach Gefühl."
 R1_TXT = "{x}. MyWhoosh oder bei gutem Wetter draußen (Karoo). Trittfrequenz 85–95. Z2: 112–150 W (FTP 200 W). Outdoor ohne Powermeter: Puls ca. 135–150."
 R2_TXT = "15 min einfahren, Hauptteil: {x}, Pause 3–5 min locker, 10 min ausfahren. FTP 200 W."
 R3_TXT = "75 min Z2 auf MyWhoosh (120–145 W), direkt danach 15 min laufen (ca. 5:15/km)."

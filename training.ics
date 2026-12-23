@@ -9,8 +9,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:2026-27-basis-w1-r2@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:✓ FTP-Test erledigt: 211 W → FTP 200 W
@@ -23,21 +23,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w1-l3@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:L3 Lockerer Lauf (40–50 min)
-DESCRIPTION:Woche 1 – Tests.\n45–60 min ruhig\, Puls bis 165\, am Ende 
- 4×20 s Steigerungen.\n\nPrio 5 von 7. Bei 3 Einheiten: Prio 1–3\, bei 5
- : Prio 1–5\, bei 7: alle. Tag frei verschiebbar\; harte Einheiten nie an
-  zwei Tagen hintereinander.
+DESCRIPTION:Woche 1 – Tests.\n45–60 min ruhig\, Puls 140–155\, am End
+ e 4×20 s Steigerungen nach Gefühl.\n\nPrio 5 von 7. Bei 3 Einheiten: Pri
+ o 1–3\, bei 5: Prio 1–5\, bei 7: alle. Tag frei verschiebbar\; harte E
+ inheiten nie an zwei Tagen hintereinander.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w1-k@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:K Kraft und Mobility (25–35 min) (optional)
@@ -50,8 +50,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w1-l2@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:✓ Lauftest erledigt: 4:28/km\, LTHR 193
@@ -64,8 +64,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w1-r1@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:R1 Rad locker 115–135 W (75–90 min)
@@ -79,8 +79,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w1-r3@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:R3 Rad locker + Koppellauf (60+15 min) (optional)
@@ -92,21 +92,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w1-l1@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:L1 Langer Lauf 14 km
-DESCRIPTION:Woche 1 – Tests.\nFlach bis wellig. Z2 = Puls 164–172 (ca. 
- 5:10–5:45/km). Z3-Ende = 4:44–5:03/km\, Puls 173–182.\n\nPrio 1 von 
- 7. Bei 3 Einheiten: Prio 1–3\, bei 5: Prio 1–5\, bei 7: alle. Tag frei
-  verschiebbar\; harte Einheiten nie an zwei Tagen hintereinander.
+DESCRIPTION:Woche 1 – Tests.\nFlach bis wellig. Locker = Puls 140–155\,
+  bergauf bis 160 (Sprechtest). Z3-Ende = 4:44–5:03/km\, Puls 173–182.\
+ n\nPrio 1 von 7. Bei 3 Einheiten: Prio 1–3\, bei 5: Prio 1–5\, bei 7: 
+ alle. Tag frei verschiebbar\; harte Einheiten nie an zwei Tagen hintereina
+ nder.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w2-k@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:K Kraft und Mobility (25–35 min) (optional)
@@ -119,8 +120,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w2-r2@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:R2 Rad Qualität: 3×10 min Sweet Spot 176–186 W
@@ -133,21 +134,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w2-l3@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:L3 Lockerer Lauf (45–60 min)
-DESCRIPTION:Woche 2 – Feiertage\, flexibel.\n45–60 min ruhig\, Puls bis
-  165\, am Ende 4×20 s Steigerungen.\n\nPrio 5 von 7. Bei 3 Einheiten: Pri
- o 1–3\, bei 5: Prio 1–5\, bei 7: alle. Tag frei verschiebbar\; harte E
- inheiten nie an zwei Tagen hintereinander.
+DESCRIPTION:Woche 2 – Feiertage\, flexibel.\n45–60 min ruhig\, Puls 140
+ –155\, am Ende 4×20 s Steigerungen nach Gefühl.\n\nPrio 5 von 7. Bei 3
+  Einheiten: Prio 1–3\, bei 5: Prio 1–5\, bei 7: alle. Tag frei verschi
+ ebbar\; harte Einheiten nie an zwei Tagen hintereinander.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w2-l2@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:L2 Lauf: 4×6 min Z4 (4:30–4:35)
@@ -160,8 +161,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w2-r3@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:R3 Rad Z2 + Koppellauf (75+15 min) (optional)
@@ -173,8 +174,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w2-r1@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:R1 Rad lang: 2:00 h Z2
@@ -187,22 +188,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w2-l1@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:L1 Langer Lauf 16 km Z2
-DESCRIPTION:Woche 2 – Feiertage\, flexibel.\nFlach bis wellig. Z2 = Puls 
- 164–172 (ca. 5:10–5:45/km). Z3-Ende = 4:44–5:03/km\, Puls 173–182.
- \n\nPrio 1 von 7. Bei 3 Einheiten: Prio 1–3\, bei 5: Prio 1–5\, bei 7:
-  alle. Tag frei verschiebbar\; harte Einheiten nie an zwei Tagen hinterein
- ander.
+DESCRIPTION:Woche 2 – Feiertage\, flexibel.\nFlach bis wellig. Locker = P
+ uls 140–155\, bergauf bis 160 (Sprechtest). Z3-Ende = 4:44–5:03/km\, P
+ uls 173–182.\n\nPrio 1 von 7. Bei 3 Einheiten: Prio 1–3\, bei 5: Prio 
+ 1–5\, bei 7: alle. Tag frei verschiebbar\; harte Einheiten nie an zwei T
+ agen hintereinander.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w3-k@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:K Kraft und Mobility (25–35 min) (optional)
@@ -215,8 +216,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w3-r2@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:R2 Rad Qualität: 2×15 min Sweet Spot 176–186 W
@@ -229,21 +230,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w3-l3@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:L3 Lockerer Lauf (45–60 min)
-DESCRIPTION:Woche 3 – Aufbau.\n45–60 min ruhig\, Puls bis 165\, am Ende
-  4×20 s Steigerungen.\n\nPrio 5 von 7. Bei 3 Einheiten: Prio 1–3\, bei 
- 5: Prio 1–5\, bei 7: alle. Tag frei verschiebbar\; harte Einheiten nie a
- n zwei Tagen hintereinander.
+DESCRIPTION:Woche 3 – Aufbau.\n45–60 min ruhig\, Puls 140–155\, am En
+ de 4×20 s Steigerungen nach Gefühl.\n\nPrio 5 von 7. Bei 3 Einheiten: Pr
+ io 1–3\, bei 5: Prio 1–5\, bei 7: alle. Tag frei verschiebbar\; harte 
+ Einheiten nie an zwei Tagen hintereinander.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w3-l2@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:L2 Lauf: 3×10 min Z4 (4:25–4:41)
@@ -256,8 +257,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w3-r3@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:R3 Rad Z2 + Koppellauf (75+15 min) (optional)
@@ -269,8 +270,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w3-r1@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:R1 Rad lang: 2:15 h Z2
@@ -283,21 +284,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w3-l1@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:L1 Langer Lauf 17 km\, letzte 3 km Z3
-DESCRIPTION:Woche 3 – Aufbau.\nFlach bis wellig. Z2 = Puls 164–172 (ca.
-  5:10–5:45/km). Z3-Ende = 4:44–5:03/km\, Puls 173–182.\n\nPrio 1 von
-  7. Bei 3 Einheiten: Prio 1–3\, bei 5: Prio 1–5\, bei 7: alle. Tag fre
- i verschiebbar\; harte Einheiten nie an zwei Tagen hintereinander.
+DESCRIPTION:Woche 3 – Aufbau.\nFlach bis wellig. Locker = Puls 140–155\
+ , bergauf bis 160 (Sprechtest). Z3-Ende = 4:44–5:03/km\, Puls 173–182.
+ \n\nPrio 1 von 7. Bei 3 Einheiten: Prio 1–3\, bei 5: Prio 1–5\, bei 7:
+  alle. Tag frei verschiebbar\; harte Einheiten nie an zwei Tagen hinterein
+ ander.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w4-k@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:K Kraft und Mobility (25–35 min) (optional)
@@ -310,8 +312,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w4-r2@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:R2 Rad Qualität: 4×8 min Schwelle 195–205 W
@@ -324,21 +326,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w4-l3@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:L3 Lockerer Lauf (45–60 min)
-DESCRIPTION:Woche 4 – Aufbau.\n45–60 min ruhig\, Puls bis 165\, am Ende
-  4×20 s Steigerungen.\n\nPrio 5 von 7. Bei 3 Einheiten: Prio 1–3\, bei 
- 5: Prio 1–5\, bei 7: alle. Tag frei verschiebbar\; harte Einheiten nie a
- n zwei Tagen hintereinander.
+DESCRIPTION:Woche 4 – Aufbau.\n45–60 min ruhig\, Puls 140–155\, am En
+ de 4×20 s Steigerungen nach Gefühl.\n\nPrio 5 von 7. Bei 3 Einheiten: Pr
+ io 1–3\, bei 5: Prio 1–5\, bei 7: alle. Tag frei verschiebbar\; harte 
+ Einheiten nie an zwei Tagen hintereinander.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w4-l2@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:L2 Lauf: 2×15 min Z4 (4:25–4:41)
@@ -351,8 +353,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w4-r3@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:R3 Rad Z2 + Koppellauf (75+15 min) (optional)
@@ -364,8 +366,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w4-r1@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:R1 Rad lang: 2:30 h Z2
@@ -378,21 +380,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w4-l1@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:L1 Langer Lauf 18 km\, letzte 4 km Z3
-DESCRIPTION:Woche 4 – Aufbau.\nFlach bis wellig. Z2 = Puls 164–172 (ca.
-  5:10–5:45/km). Z3-Ende = 4:44–5:03/km\, Puls 173–182.\n\nPrio 1 von
-  7. Bei 3 Einheiten: Prio 1–3\, bei 5: Prio 1–5\, bei 7: alle. Tag fre
- i verschiebbar\; harte Einheiten nie an zwei Tagen hintereinander.
+DESCRIPTION:Woche 4 – Aufbau.\nFlach bis wellig. Locker = Puls 140–155\
+ , bergauf bis 160 (Sprechtest). Z3-Ende = 4:44–5:03/km\, Puls 173–182.
+ \n\nPrio 1 von 7. Bei 3 Einheiten: Prio 1–3\, bei 5: Prio 1–5\, bei 7:
+  alle. Tag frei verschiebbar\; harte Einheiten nie an zwei Tagen hinterein
+ ander.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w5-k@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:K Kraft und Mobility (25–35 min) (optional)
@@ -405,8 +408,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w5-r2@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:R2 Rad Qualität: 60 min locker\, 6×30 s hohe Trittfrequenz
@@ -419,21 +422,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w5-l3@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:L3 Lockerer Lauf (45–60 min)
-DESCRIPTION:Woche 5 – Entlastung.\n45–60 min ruhig\, Puls bis 165\, am 
- Ende 4×20 s Steigerungen.\n\nPrio 5 von 7. Bei 3 Einheiten: Prio 1–3\, 
- bei 5: Prio 1–5\, bei 7: alle. Tag frei verschiebbar\; harte Einheiten n
- ie an zwei Tagen hintereinander.
+DESCRIPTION:Woche 5 – Entlastung.\n45–60 min ruhig\, Puls 140–155\, a
+ m Ende 4×20 s Steigerungen nach Gefühl.\n\nPrio 5 von 7. Bei 3 Einheiten
+ : Prio 1–3\, bei 5: Prio 1–5\, bei 7: alle. Tag frei verschiebbar\; ha
+ rte Einheiten nie an zwei Tagen hintereinander.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w5-l2@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:L2 Lauf: 6×1 min Z5\, 2 min locker
@@ -446,8 +449,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w5-r3@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:R3 Rad Z2 + Koppellauf (75+15 min) (optional)
@@ -459,8 +462,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w5-r1@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:R1 Rad lang: 1:30 h Z2
@@ -473,21 +476,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w5-l1@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:L1 Langer Lauf 14 km Z2
-DESCRIPTION:Woche 5 – Entlastung.\nFlach bis wellig. Z2 = Puls 164–172 
- (ca. 5:10–5:45/km). Z3-Ende = 4:44–5:03/km\, Puls 173–182.\n\nPrio 1
-  von 7. Bei 3 Einheiten: Prio 1–3\, bei 5: Prio 1–5\, bei 7: alle. Tag
-  frei verschiebbar\; harte Einheiten nie an zwei Tagen hintereinander.
+DESCRIPTION:Woche 5 – Entlastung.\nFlach bis wellig. Locker = Puls 140–
+ 155\, bergauf bis 160 (Sprechtest). Z3-Ende = 4:44–5:03/km\, Puls 173–
+ 182.\n\nPrio 1 von 7. Bei 3 Einheiten: Prio 1–3\, bei 5: Prio 1–5\, be
+ i 7: alle. Tag frei verschiebbar\; harte Einheiten nie an zwei Tagen hinte
+ reinander.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w6-k@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:K Kraft und Mobility (25–35 min) (optional)
@@ -500,8 +504,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w6-r2@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:R2 Rad Qualität: 5×4 min VO2max 220–235 W\, 3 min locker
@@ -514,21 +518,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w6-l3@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:L3 Lockerer Lauf (45–60 min)
-DESCRIPTION:Woche 6 – Aufbau.\n45–60 min ruhig\, Puls bis 165\, am Ende
-  4×20 s Steigerungen.\n\nPrio 5 von 7. Bei 3 Einheiten: Prio 1–3\, bei 
- 5: Prio 1–5\, bei 7: alle. Tag frei verschiebbar\; harte Einheiten nie a
- n zwei Tagen hintereinander.
+DESCRIPTION:Woche 6 – Aufbau.\n45–60 min ruhig\, Puls 140–155\, am En
+ de 4×20 s Steigerungen nach Gefühl.\n\nPrio 5 von 7. Bei 3 Einheiten: Pr
+ io 1–3\, bei 5: Prio 1–5\, bei 7: alle. Tag frei verschiebbar\; harte 
+ Einheiten nie an zwei Tagen hintereinander.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w6-l2@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:L2 Lauf: 3×12 min Z4 (4:25–4:41)
@@ -541,8 +545,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w6-r3@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:R3 Rad Z2 + Koppellauf (75+15 min) (optional)
@@ -554,8 +558,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w6-r1@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:R1 Rad lang: 2:30 h mit 3×15 min Z3 (155–175 W)
@@ -568,21 +572,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w6-l1@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:L1 Langer Lauf 19 km\, letzte 5 km Z3
-DESCRIPTION:Woche 6 – Aufbau.\nFlach bis wellig. Z2 = Puls 164–172 (ca.
-  5:10–5:45/km). Z3-Ende = 4:44–5:03/km\, Puls 173–182.\n\nPrio 1 von
-  7. Bei 3 Einheiten: Prio 1–3\, bei 5: Prio 1–5\, bei 7: alle. Tag fre
- i verschiebbar\; harte Einheiten nie an zwei Tagen hintereinander.
+DESCRIPTION:Woche 6 – Aufbau.\nFlach bis wellig. Locker = Puls 140–155\
+ , bergauf bis 160 (Sprechtest). Z3-Ende = 4:44–5:03/km\, Puls 173–182.
+ \n\nPrio 1 von 7. Bei 3 Einheiten: Prio 1–3\, bei 5: Prio 1–5\, bei 7:
+  alle. Tag frei verschiebbar\; harte Einheiten nie an zwei Tagen hinterein
+ ander.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w7-k@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:K Kraft und Mobility (25–35 min) (optional)
@@ -595,8 +600,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w7-r2@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:FTP-Retest MyWhoosh (60 min)
@@ -611,21 +616,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w7-l3@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:L3 Lockerer Lauf (45–60 min)
-DESCRIPTION:Woche 7 – Aufbau\, FTP-Retest.\n45–60 min ruhig\, Puls bis 
- 165\, am Ende 4×20 s Steigerungen.\n\nPrio 5 von 7. Bei 3 Einheiten: Prio
-  1–3\, bei 5: Prio 1–5\, bei 7: alle. Tag frei verschiebbar\; harte Ei
- nheiten nie an zwei Tagen hintereinander.
+DESCRIPTION:Woche 7 – Aufbau\, FTP-Retest.\n45–60 min ruhig\, Puls 140
+ –155\, am Ende 4×20 s Steigerungen nach Gefühl.\n\nPrio 5 von 7. Bei 3
+  Einheiten: Prio 1–3\, bei 5: Prio 1–5\, bei 7: alle. Tag frei verschi
+ ebbar\; harte Einheiten nie an zwei Tagen hintereinander.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w7-l2@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:L2 Lauf: 6×1 km in 4:20\, 90 s Trab
@@ -638,8 +643,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w7-r3@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:R3 Rad Z2 + Koppellauf (75+15 min) (optional)
@@ -651,8 +656,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w7-r1@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:R1 Rad lang: 2:30 h Z2
@@ -665,16 +670,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-basis-w7-l1@triathlon-training
-DTSTAMP:20261216T162507Z
-SEQUENCE:3
+DTSTAMP:20261223T164958Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:L1 Langer Lauf 20 km\, letzte 5 km Z3
-DESCRIPTION:Woche 7 – Aufbau\, FTP-Retest.\nFlach bis wellig. Z2 = Puls 1
- 64–172 (ca. 5:10–5:45/km). Z3-Ende = 4:44–5:03/km\, Puls 173–182.\
- n\nPrio 1 von 7. Bei 3 Einheiten: Prio 1–3\, bei 5: Prio 1–5\, bei 7: 
- alle. Tag frei verschiebbar\; harte Einheiten nie an zwei Tagen hintereina
- nder.
+DESCRIPTION:Woche 7 – Aufbau\, FTP-Retest.\nFlach bis wellig. Locker = Pu
+ ls 140–155\, bergauf bis 160 (Sprechtest). Z3-Ende = 4:44–5:03/km\, Pu
+ ls 173–182.\n\nPrio 1 von 7. Bei 3 Einheiten: Prio 1–3\, bei 5: Prio 1
+ –5\, bei 7: alle. Tag frei verschiebbar\; harte Einheiten nie an zwei Ta
+ gen hintereinander.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
