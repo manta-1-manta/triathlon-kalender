@@ -51,7 +51,7 @@ def events():
             yield w, "L2", d(3), "Laufpause, optional Rad locker 30–40 min", "Kein Lauf. Optional 30–40 min MyWhoosh 110–130 W, Trittfrequenz 92–98.", 6
             yield w, "R3", d(4), "R3 Rad Tempo 3×10 min 160–170 W (70 min)", "15 min einfahren, 3×10 min Tempo 160–170 W, 5 min locker dazwischen, 10 min ausfahren. Trittfrequenz 92–98. Kein Koppellauf.", 3
             yield w, "R1", d(5), f"R1 Rad lang: {r1}", R1_TXT.format(x=r1), 2
-            yield w, "L1", d(6), "L1 Lockerer Lauf 8–10 km (oder Rad Z2)", "Nur wenn morgens beide Füße ruhig sind: 8–10 km locker, Puls 140–155, keine Steigerungen. Sonst 60–90 min Rad Z2 (112–150 W).", 1
+            yield w, "L1", d(6), "L1 Lockerer Lauf 8–10 km (oder Rad Z2)", "Nur wenn es sich morgens gut anfühlt: 8–10 km locker, Puls 140–155, keine Steigerungen. Sonst 60–90 min Rad Z2 (112–150 W).", 1
         else:
             yield w, "K", d(0), "K Kraft und Mobility (25–35 min)", K_TXT, 6
             if r2 is None:
