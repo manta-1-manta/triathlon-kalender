@@ -17,7 +17,7 @@ WEEKS = {
 L1_TXT = "Flach bis wellig. Locker = Puls 140–155, bergauf bis 160 (Sprechtest). Z3-Ende = 4:44–5:03/km, Puls 173–182."
 L2_TXT = "15 min einlaufen, Hauptteil: {x}, Pause 2 min traben, 10 min auslaufen. Z4 = 4:25–4:41/km, Puls 183–192 (LTHR 193)."
 L3_TXT = "45–60 min ruhig, Puls 140–155, am Ende 4×20 s Steigerungen nach Gefühl."
-R1_TXT = "{x}. MyWhoosh oder bei gutem Wetter draußen (Karoo). Trittfrequenz 85–95. Z2: 112–150 W (FTP 200 W). Outdoor ohne Powermeter: Puls ca. 135–150."
+R1_TXT = "{x}. MyWhoosh oder bei gutem Wetter draußen (Karoo). Trittfrequenz 92–98. Z2: 112–150 W (FTP 200 W). Outdoor ohne Powermeter: Puls ca. 135–150."
 R2_TXT = "15 min einfahren, Hauptteil: {x}, Pause 3–5 min locker, 10 min ausfahren. FTP 200 W."
 R3_TXT = "75 min Z2 auf MyWhoosh (120–145 W), direkt danach 15 min laufen (ca. 5:15/km)."
 K_TXT = "Hip Mobility plus Rumpf: Kniebeugen, Ausfallschritte, Wadenheben, Planks, Glute Bridges, je 3 Sätze. Kein Muskelkater vor L1."
@@ -43,6 +43,15 @@ def events():
             yield w, "R1", d(3), "R1 Rad locker 115–135 W (75–90 min)", R1_TXT.format(x="75–90 min, nach dem Lauftest am unteren Ende (115–135 W)"), 2
             yield w, "R3", d(4), "R3 Rad locker + Koppellauf (60+15 min)", R3_TXT, 7
             yield w, "L1", d(6), f"L1 Langer Lauf {l1}", L1_TXT, 1
+        elif w == 2:
+            # 23.12. umgebaut: Laufwoche ruhig, keine schnellen Läufe/Steigerungen, Reize aufs Rad
+            yield w, "K", d(0), "K Kraft und Mobility (25–35 min)", K_TXT, 6
+            yield w, "R2", d(1), "✓ R2 Sweet Spot 3×10 min erledigt", "Gefahren 22.12.: Intervalle ca. 185–190 W, Puls bis 178. FTP 200 W passt.", 4
+            yield w, "L3", d(2), "✓ L3 Lockerer Lauf 8,8 km erledigt", "Gelaufen 23.12.: 8,8 km, 5:46/km, Puls Ø 158.", 5
+            yield w, "L2", d(3), "Laufpause, optional Rad locker 30–40 min", "Kein Lauf. Optional 30–40 min MyWhoosh 110–130 W, Trittfrequenz 92–98.", 6
+            yield w, "R3", d(4), "R3 Rad Tempo 3×10 min 160–170 W (70 min)", "15 min einfahren, 3×10 min Tempo 160–170 W, 5 min locker dazwischen, 10 min ausfahren. Trittfrequenz 92–98. Kein Koppellauf.", 3
+            yield w, "R1", d(5), f"R1 Rad lang: {r1}", R1_TXT.format(x=r1), 2
+            yield w, "L1", d(6), "L1 Lockerer Lauf 8–10 km (oder Rad Z2)", "Nur wenn morgens beide Füße ruhig sind: 8–10 km locker, Puls 140–155, keine Steigerungen. Sonst 60–90 min Rad Z2 (112–150 W).", 1
         else:
             yield w, "K", d(0), "K Kraft und Mobility (25–35 min)", K_TXT, 6
             if r2 is None:
